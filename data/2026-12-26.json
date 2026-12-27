@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-26",
+  "title": "首刊 · 今日热议",
+  "stories": [
+    {
+      "category": "社区争议",
+      "project": "anthropics/rattle",
+      "eventDate": "12-26 · 后续报道",
+      "title": "一个 PR 想把整个研发仓库删掉",
+      "summary": "Anthropic 的 Rattle 项目出现了一份名为 No Thanks 的删除型 PR。GitHub 上的相关 Issue 在 12 月 20 日记录了这份 PR 的内容与大量讨论；12 月 26 日，Self-Host Weekly 又提到原 PR 已被移除。它成为开源社区讨论 AI 研究发布方式的一场标志性争论。",
+      "context": "原 PR 目前无法直接复核；删除与热度情况来自相关 Issue 和报道，不将反对意见等同于全体开发者共识。",
+      "sources": [{"label":"GitHub 相关 Issue #1435","url":"https://github.com/anthropics/rattle/issues/1435"},{"label":"12 月 26 日后续报道","url":"https://selfh.st/weekly/2026-12-26/"},{"label":"事件回顾","url":"https://www.explainx.ai/blog/anthropic-rattle-no-thanks-pull-request-most-reacted-github-pr-december-2026"}]
+    },
+    {
+      "category": "许可之争",
+      "project": "the-shop/mitnc",
+      "eventDate": "12-26",
+      "title": "MIT 衍生许可证把 AI 研究限制写进排除条件",
+      "summary": "MITNC-1.1 于 12 月 24 日提交，不再只围绕单一公司，而是描述特定的 AI 训练、研究限制及不对等访问条件。12 月 26 日，PR #220 又提议增加 AGENTS.md，让 Claude 客户端避免处理该仓库。",
+      "context": "MITNC 自称是源码可见而非 OSI 开源许可证；#220 只是提案，不能视为既有条款或已合并变更。",
+      "sources": [{"label":"1.1 版本提交","url":"https://github.com/the-shop/mitnc/commit/8dea197056e82416279401cd7223d6ff8ad0f198"},{"label":"许可证原文","url":"https://github.com/the-shop/mitnc/blob/main/LICENSE"},{"label":"12 月 26 日 PR #220","url":"https://github.com/the-shop/mitnc/pull/220"}]
+    },
+    {
+      "category": "技术热议",
+      "project": "CyberTofue/Superintelligence-1",
+      "eventDate": "12-26",
+      "title": "7290 万参数的「超级智能」引发基准测试争论",
+      "summary": "该 GitHub 项目自称用 200 亿 token 训练了一个 7290 万参数的推理模型，在部分数学和科学基准上超过若干更大、较早的模型。12 月 26 日在 Hacker News 引发讨论：支持者看重小模型实验及公开代码，质疑者则指出比较对象偏旧、题目适配和过拟合风险。",
+      "context": "这些成绩来自项目方自报；尚未独立复现，不代表模型在所有任务上超过现代大型模型。",
+      "sources": [{"label":"项目与基准表","url":"https://github.com/CyberTofue/Superintelligence-1"},{"label":"Hacker News 原讨论","url":"https://news.ycombinator.com/item?id=51062125"}]
+    },
+    {
+      "category": "平台争议",
+      "project": "GitHub Community",
+      "eventDate": "12-26",
+      "title": "维护者吐槽：修完漏洞，安全计数却只增不减",
+      "summary": "在 GitHub Community #206272 中，用户认为已公开、已处理的安全公告仍计入仓库 Security and quality 标签旁的数字，容易被访客误认成尚未修复的问题。12 月 26 日有人进一步指出，这可能倒过来削弱维护者主动公开安全公告的动力。",
+      "context": "这是一项尚未获正式答复的产品反馈，不是 GitHub 已确认变更计数策略的公告。",
+      "sources": [{"label":"GitHub Community 讨论 #206272","url":"https://github.com/orgs/community/discussions/206272?sort=top"}]
+    }
+  ]
+}

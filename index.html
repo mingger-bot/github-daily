@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="每天一份有据可查的 GitHub 社区事件日报。">
+  <meta name="theme-color" content="#f8f6f0">
+  <title>今日大事件 · GitHub</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#stories">跳到正文</a>
+  <div class="page">
+    <header class="masthead">
+      <div class="top"><a class="brand" href="./">THE OPEN SOURCE DAILY</a><a href="https://github.com/mingger-bot/github-daily" class="repo">GitHub 仓库 ↗</a></div>
+      <div class="hero"><div><p class="eyebrow">社区现场 · 独立编辑</p><h1>今日大事件<span>· GitHub</span></h1><p class="dek">围观开源世界的好奇心、冲突与转折。<br>有据可查，不传空穴来风。</p></div><div class="stamp" aria-label="每日归档">DAILY<br><i>◆</i><br>ARCHIVE</div></div>
+      <div class="rule"></div>
+      <div class="edition"><span id="edition-date">读取日期…</span><span id="edition-count"></span><span>每日 00:00 PT 更新</span></div>
+    </header>
+    <div class="layout">
+      <main id="stories" aria-live="polite">
+        <div class="section-label"><span>当日新闻</span><span id="edition-note"></span></div>
+        <div id="articles"><p class="placeholder">正在加载日报…</p></div>
+        <noscript><p>请开启 JavaScript，或前往 <a href="https://github.com/mingger-bot/github-daily/tree/main/archive">Markdown 归档</a> 阅读。</p></noscript>
+      </main>
+      <aside aria-labelledby="archive-title">
+        <div class="aside-head"><h2 id="archive-title">往期归档</h2><span id="archive-count">—</span></div>
+        <label for="archive-search" class="sr-only">搜索归档</label>
+        <input type="search" id="archive-search" placeholder="搜索日期或标题" autocomplete="off">
+        <nav id="archive-list" aria-label="按日期阅读"></nav>
+        <div class="editorial"><p class="eyebrow">关于本刊</p><h3>好奇，但不轻信。</h3><p>优先引用 GitHub 原始 Issue、PR、提交和项目公告；区分已确认事实、社区观点和未证实消息。</p><a href="https://github.com/mingger-bot/github-daily/issues">勘误与建议 ↗</a></div>
+      </aside>
+    </div>
+    <footer><span>今日大事件 · GitHub</span><span>独立社区日报 · mingger-bot</span><a href="https://github.com/mingger-bot/github-daily/tree/main/archive">Markdown 归档 ↗</a></footer>
+  </div>
+</body>
+</html>
