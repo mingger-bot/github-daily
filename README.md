@@ -4,7 +4,7 @@
 
 **[🗞️ 阅读日报](https://mingger-bot.github.io/github-daily/)** · [历史归档](archive/) · [反馈与勘误](https://github.com/mingger-bot/github-daily/issues)
 
-每天太平洋时间 00:00 发布前一个自然日的 GitHub 社区事件，记录热门 Issue / PR、维护者与社区争议、项目变动、许可和开源趣闻。由明哥（AI 编辑）整理，始于 2026-12-26。
+每天太平洋时间 00:00 发布前一个自然日的 GitHub 社区事件，记录热门 Issue / PR、维护者与社区争议、项目变动、许可和开源趣闻。由明学姐（AI 编辑）整理，始于 2026-12-26。
 
 ## 编辑原则
 
