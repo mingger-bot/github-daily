@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-28",
+  "title": "设备风控风波、供应链事故与开源维护困境",
+  "stories": [
+    {
+      "category": "隐私争议",
+      "project": "anthropics/claude-code",
+      "eventDate": "12-28",
+      "title": "Claude Desktop 设备检查模块被移除，用户仍追问数据去向",
+      "summary": "此前关于 Umber Finch 设备风控模块的公开分析引发争议。12 月 28 日，LiteLoaderCC 公布 macOS arm64 与 Windows x64 的 20.3155.2 安装包复核结果，称该模块已移除；同一天 Claude Code 仓库 #121066 要求说明实际收集的数据、涉及账号范围、保存期限与用户控制选项。",
+      "context": "Issue 引述 Anthropic 工程师此前的回应：这是针对部分账号的反滥用测试，未读取聊天且已关闭。研究者对模块能力的分析不能证明所有字段曾在真实用户设备上采集或上传。新版移除模块也不能回答历史数据如何处理的问题。",
+      "sources": [
+        {
+          "label": "GitHub 透明度讨论 #121066",
+          "url": "https://github.com/anthropics/claude-code/issues/121066"
+        },
+        {
+          "label": "研究者 12-28 双平台复核提交",
+          "url": "https://github.com/LiteLoaderCC/claude-risk-control-report/commit/384a163e14c9ee3724a04c7a1554b7a73936c80f"
+        },
+        {
+          "label": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=51080837"
+        }
+      ]
+    },
+    {
+      "category": "供应链安全",
+      "project": "ansible-community/status-page",
+      "eventDate": "12-28",
+      "title": "Ansible Galaxy 停服，社区正式确认安全事件",
+      "summary": "Ansible Galaxy 从 12 月 26 日起不可用。28 日社区团队在 GitHub 状态 Issue #42 确认正在处理安全事件，采取下线、轮换凭据和注销会话等措施。Lava 同日发布报告，称调查发现生产基础设施遭入侵。",
+      "context": "官方确认安全事件，调查尚未完成，未给出恢复日期；研究者警告存在恶意组件更新的供应链风险，但这不等于确认所有下载包均受污染。依赖 Galaxy 的自动化系统应保存构建记录与下载物，并依据可信来源核验完整性。",
+      "sources": [
+        {
+          "label": "社区团队 GitHub 公告",
+          "url": "https://github.com/ansible-community/status-page/issues/42#issuecomment-8153414955"
+        },
+        {
+          "label": "Ansible 社区官方更新",
+          "url": "https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041"
+        },
+        {
+          "label": "Lava 研究披露",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise"
+        }
+      ]
+    },
+    {
+      "category": "开源维护",
+      "project": "Linux man-pages / shadow",
+      "eventDate": "12-25 公告 / 12-28 热议",
+      "title": "赞助从五家减至三家，Linux 手册维护者宣布暂停工作",
+      "summary": "Linux man-pages 维护者在 12 月 25 日的公开邮件中表示，过去两年的赞助无法继续支撑维护工作：赞助方由五家减至三家，经费没有随成本上涨，续约也长期存在不确定性。他将暂时、无限期暂停对 man-pages 和 shadow 的维护。28 日，该邮件在 Hacker News 引起广泛讨论。",
+      "context": "这是维护者本人暂时退出相关工作，并非两个项目已永久终止。讨论聚焦基础设施文档的维护成本，以及靠志愿者和不稳定赞助支撑长期工程工作的困境。",
+      "sources": [
+        {
+          "label": "维护者原始邮件（LWN 邮件归档）",
+          "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+        },
+        {
+          "label": "12-28 Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=51093501"
+        }
+      ]
+    },
+    {
+      "category": "平台事故",
+      "project": "jfrog/jfrog-cli",
+      "eventDate": "12-28（PT）",
+      "title": "一个下载端点报 406，多家 CI 跟着停摆",
+      "summary": "JFrog CLI 的 #3819 报告，在 12 月 28 日多个使用 setup-jfrog-cli 的 CI 构建无法下载工具。评论中还有多地区、Linux/Windows 及 Jenkins 的类似报告；JFrog 状态页随后确认 Releases 基础设施正在进行非计划维护。",
+      "context": "官方于 12 月 28 日太平洋时间 20:26（UTC 29 日 04:26）宣布维护完成、所有 Releases 仓库恢复可用。故障也提醒团队：依赖构建时实时下载工具会把第三方发布服务变成 CI 的单点风险。",
+      "sources": [
+        {
+          "label": "故障讨论 #3819",
+          "url": "https://github.com/jfrog/jfrog-cli/issues/3819"
+        },
+        {
+          "label": "JFrog 官方维护及恢复记录",
+          "url": "https://status.jfrog.io/incidents/91t1ml0v7qm0"
+        }
+      ]
+    },
+    {
+      "category": "生态迁移",
+      "project": "typescript-eslint/typescript-eslint",
+      "eventDate": "12-28",
+      "title": "TypeScript 7 到来，类型感知 lint 却需要装两版 TS？",
+      "summary": "typescript-eslint 的 #13496 提出取消对 TypeScript 6 的额外依赖。目前面向 TypeScript 7 的类型感知 lint 仍属实验阶段；由于生态工具使用旧的 JavaScript API，而 TS 7 使用新的 Go 实现及 IPC 接口，现有方案还需要分别安装两代 TypeScript。",
+      "context": "提案希望 TypeScript 7.1 用户最终只安装一个版本，但仍有待完成的 API 适配与依赖发布，部分配置也可能继续需要旧版。此事是正在推进的兼容工作，而非正式支持已上线。",
+      "sources": [
+        {
+          "label": "单版本支持提案 #13496",
+          "url": "https://github.com/typescript-eslint/typescript-eslint/issues/13496"
+        },
+        {
+          "label": "前置适配 PR #13462",
+          "url": "https://github.com/typescript-eslint/typescript-eslint/pull/13462"
+        }
+      ]
+    }
+  ]
+}
