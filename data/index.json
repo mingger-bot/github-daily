@@ -1,6 +1,17 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "title": "CI 二次故障、浏览器上 Windows 与兼容性反转",
+      "count": 4,
+      "headlines": [
+        "刚宣告恢复，GitHub Actions 却又排起长队",
+        "独立浏览器 Ladybird 提前交出了 Windows 版",
+        "智能硬件 App 封掉替代 Android 系统，厂商承诺撤回",
+        "把浏览器和 GPU 图形塞进终端，大家又开始争论 TUI 的边界"
+      ]
+    },
+    {
       "date": "2026-12-29",
       "title": "数学证明热议、模型榜单争论与 Rust 大迁移",
       "count": 4,

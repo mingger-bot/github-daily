@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-30",
+  "title": "CI 二次故障、浏览器上 Windows 与兼容性反转",
+  "stories": [
+    {
+      "category": "服务事故",
+      "project": "GitHub Actions",
+      "eventDate": "12-30",
+      "title": "刚宣告恢复，GitHub Actions 却又排起长队",
+      "summary": "GitHub 当天 UTC 16:21 宣布 runner group 更新延迟已解决，随后 Community #216825 出现大量新反馈：不同账户、公开及私有仓库的任务一直等待 runner，反复取消重跑也未必奏效。官方于 20:05 UTC 开始调查第二起延迟事件。",
+      "context": "GitHub 解释，较早事故的缓解措施增加了 runner 更新事件的产生量，后台消费速度跟不上；标准、自托管及大型 runner 均被纳入调查。UTC 31 日 00:19（太平洋 30 日 16:19）第二起事件标记恢复，详细根因报告仍待发布。两起事件有联系，却不是同一个恢复公告。",
+      "sources": [
+        {
+          "label": "社区故障讨论 #216825",
+          "url": "https://github.com/orgs/community/discussions/216825"
+        },
+        {
+          "label": "官方第二起事件通报",
+          "url": "https://www.githubstatus.com/incidents/7tc25rmr251l"
+        },
+        {
+          "label": "官方事故记录 API",
+          "url": "https://www.githubstatus.com/api/v2/incidents.json"
+        }
+      ]
+    },
+    {
+      "category": "项目进展",
+      "project": "LadybirdBrowser/ladybird",
+      "eventDate": "12-30",
+      "title": "独立浏览器 Ladybird 提前交出了 Windows 版",
+      "summary": "Ladybird 维护者宣布 2026.53.0 Alpha 已提供原生 Windows x64 构建。原本计划晚些时候支持 Windows，但团队称大量用户请求让它提前。官方介绍，这一版沿用 Linux、macOS 的引擎，并接入 Direct3D、GPU 视频解码和 Windows 平台服务。",
+      "context": "GitHub 的 Windows 支持跟踪早在此前就已启动，这次是可下载的原生 Alpha，不是仅依靠 WSL 运行的版本。HN 上有人期待它成为 Chromium 以外的嵌入式网页引擎，也有人质疑图形应用继续依赖 HTML 的方向。官方明确不保证 Alpha 的安全性和成熟度，暂不能视为日常浏览器的全面替代。",
+      "sources": [
+        {
+          "label": "Ladybird 官方发布公告",
+          "url": "https://ladybird.org/posts/windows-alpha/"
+        },
+        {
+          "label": "Windows 支持跟踪 #38",
+          "url": "https://github.com/LadybirdBrowser/ladybird/issues/38"
+        },
+        {
+          "label": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=51120999"
+        }
+      ]
+    },
+    {
+      "category": "兼容性争议",
+      "project": "GrapheneOS / Withings",
+      "eventDate": "12-30",
+      "title": "智能硬件 App 封掉替代 Android 系统，厂商承诺撤回",
+      "summary": "Withings 在 12 月 21 日的 26.50.1 Android 更新说明中称，新的 Google Play Integrity 检查要求注册的操作系统，GrapheneOS 或 microG 用户即使安装 Play Store 也无法继续使用 App。随后用户就设备兼容性和已购硬件的可用性提出质疑。12 月 30 日，Withings 客服正式发帖承诺撤回这项改动并道歉。",
+      "context": "官方把原变化解释为加强安全性的措施，计划于 2027 年 1 月 4 日发布 27.01 并逐步推送，以恢复更新前的使用方式。截稿时这仍是发布计划，不是已经恢复的实测结果。这场争议的核心是平台认证与用户选择操作系统的权利如何共存，而非替代系统必然不安全。",
+      "sources": [
+        {
+          "label": "Withings 26.50.1 官方更新日志",
+          "url": "https://support.withings.com/hc/en-us/articles/50398036309905-Withings-App-2026-Q4-Release-Notes"
+        },
+        {
+          "label": "12-30 官方撤回公告",
+          "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033"
+        },
+        {
+          "label": "Hacker News 社区讨论",
+          "url": "https://news.ycombinator.com/item?id=51121469"
+        }
+      ]
+    },
+    {
+      "category": "开源趣闻",
+      "project": "terminal-graphics/tgk",
+      "eventDate": "12-30 热议",
+      "title": "把浏览器和 GPU 图形塞进终端，大家又开始争论 TUI 的边界",
+      "summary": "MIT 许可的 Rust 项目 Terminal Graphics Kit 当天登上 HN。项目展示了在现代终端及 SSH 会话中绘制交互图形、图表、网页和 WebGL 内容的能力，并提供 Claude Code 插件。它甚至把 Ladybird 当作其中一种网页渲染后端。",
+      "context": "讨论里有用户认为既然要看网页和图形，为何不直接使用桌面 GUI；也有人看重远程计算和编码会话中不用切换窗口便可浏览结果。开发者倾向于在传统终端应用上适度增加图形。项目所列终端兼容性、性能及交互能力都有具体条件，本刊未作跨终端实测。",
+      "sources": [
+        {
+          "label": "TGK GitHub 仓库",
+          "url": "https://github.com/terminal-graphics/tgk"
+        },
+        {
+          "label": "项目说明和演示",
+          "url": "https://www.tgk.dev/"
+        },
+        {
+          "label": "Hacker News 讨论",
+          "url": "https://news.ycombinator.com/item?id=51123381"
+        }
+      ]
+    }
+  ]
+}
