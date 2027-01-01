@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-31",
+  "title": "隐私事件获官方确认、AI 修编译器与万亿模型开权重",
+  "stories": [
+    {
+      "category": "隐私争议",
+      "project": "Claude / Sift",
+      "eventDate": "12-31",
+      "title": "GitHub 上的缓存证据引发争议，Anthropic 承认标题数据被误传",
+      "summary": "12 月 31 日，一份公开 GitHub 证据引起 HN 热议，指向 Claude 向风控供应商 Sift 发送会话标题的问题。太平洋时间当日傍晚，Anthropic 发布帮助中心说明，确认聊天、项目及产物标题曾被误传，部分页面地址可能含预填提示词，有限情况下还涉及已授权的移动端位置数据。网页及桌面端的标题共享涉及 2024 年 6 月至 2026 年 12 月。",
+      "context": "官方称完整对话未被共享，Claude API、终端 CLI 及桌面第三方模式的标题不在受影响范围内；Sift 表示没有利用这些标题训练模型。官方正在修复并推动删除相关数据，尚不能视为删除已完成。与此前的设备风控测试属于不同事件。本刊不转载或直接链接包含私人会话数据的原始缓存。",
+      "sources": [
+        {
+          "label": "Claude 官方事件说明",
+          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"
+        },
+        {
+          "label": "HN 官方说明讨论（太平洋 12-31）",
+          "url": "https://news.ycombinator.com/item?id=51141937"
+        }
+      ]
+    },
+    {
+      "category": "维护者动向",
+      "project": "nim-lang/nimony",
+      "eventDate": "12-29 发版，12-31 热议",
+      "title": "Nimony 首个稳定版：一个月 600 多个 Bug，开发者强调人工审阅",
+      "summary": "Nim 的新编译器实现 Nimony 于 12 月 29 日发布首个稳定版 6.0.0，并在 31 日再次引发 HN 讨论；当天还发布了 6.0.1 nightly。团队自述，从 0.6.4 到 6.0.0 修复了 600 多个缺陷，大量借助 AI 查找和修复组合用例，同时坚持每行代码都由人审阅，并由人决定语言设计。",
+      "context": "6.x 承诺保持可编译代码的兼容性；已知漏洞若涉及破坏性修复将提供警告与迁移期。团队关于 AI 找 Bug 的数量与效率属于项目自述，不是一般性的生产力实测。6.0.1 nightly 也不是新的正式稳定版本。维护者怎样在快速迭代与长期兼容承诺间取得平衡，比单纯的修复数量更值得关注。",
+      "sources": [
+        {
+          "label": "Nimony 6.0.0 官方公告",
+          "url": "https://nimony.org/version_6_0_0.html"
+        },
+        {
+          "label": "12-31 nightly 发布记录",
+          "url": "https://github.com/nim-lang/nimony-website/releases/tag/nightly-6.0.1-a86153b3c"
+        },
+        {
+          "label": "GitHub 源码",
+          "url": "https://github.com/nim-lang/nimony"
+        },
+        {
+          "label": "HN 12-31 讨论",
+          "url": "https://news.ycombinator.com/item?id=51135159"
+        }
+      ]
+    },
+    {
+      "category": "开源趣闻",
+      "project": "sunmodza/picgrep",
+      "eventDate": "12-31",
+      "title": "把 grep 用到图片上，社区顺手修了缓存和 Unicode 文件名",
+      "summary": "新项目 Picgrep 是 MIT 许可的 Rust 图片检索工具，支持按物体数量、空间关系、OCR 及 CLIP 等视觉特征查询本地图片。在 Show HN 讨论热度上升之际，PR #9 将重复查询改成复用未变化文件的哈希、批量访问 SQLite 缓存并保存相似度指纹，随后于太平洋时间 31 日合并。",
+      "context": "PR 作者在特定 Linux 笔记本及 2,000 张小图上测得相似度重复检索中位数由 1,499 ms 降至 29 ms，但未测试 macOS、Windows 或 YOLO/OCR/CLIP 查询。同日 #17 还修复了预览图截断长文件名时可能落在 UTF-8 字符中间而崩溃的问题；非 ASCII 字符在预览字体中的显示仍未解决。这里的性能是贡献者测试结果，而非通用保证。",
+      "sources": [
+        {
+          "label": "Picgrep 仓库",
+          "url": "https://github.com/sunmodza/picgrep"
+        },
+        {
+          "label": "缓存优化 PR #9",
+          "url": "https://github.com/sunmodza/picgrep/pull/9"
+        },
+        {
+          "label": "Unicode 文件名修复 PR #17",
+          "url": "https://github.com/sunmodza/picgrep/pull/17"
+        },
+        {
+          "label": "Show HN 讨论",
+          "url": "https://news.ycombinator.com/item?id=51129845"
+        }
+      ]
+    },
+    {
+      "category": "模型与许可",
+      "project": "River AI / Hugging Face",
+      "eventDate": "12-31",
+      "title": "2.66 万亿参数基础模型开放权重，许可证却要求衍生模型保留 River 名称",
+      "summary": "River AI 发布 River-1-Base，并在 Hugging Face 提供权重和参考实现。团队称它有 2.66 万亿总参数、每 token 激活约 528 亿参数，原生上下文为 100 万 token；原始 BF16 权重约 5.32 TB。当天模型仓库先发布初版，随后两次调整许可证文件，最终版本第 10 条对使用该模型创建或训练后发布的 AI 模型提出命名条件。",
+      "context": "这是预训练基础模型，并不是开箱即用的聊天模型。官方展示的效率与基准成绩尚需独立复核；稀疏激活不意味着总权重存储消失。权重可获取不等于采用无额外条件的标准开源许可，分发衍生模型时仍须核对具体许可证。",
+      "sources": [
+        {
+          "label": "River 官方发布公告",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "label": "Hugging Face 模型卡",
+          "url": "https://huggingface.co/riverai-org/River-1-Base"
+        },
+        {
+          "label": "当天许可证更新提交",
+          "url": "https://huggingface.co/riverai-org/River-1-Base/commit/89ec1a28776df17cd27a4289a83b4ff00e93e298"
+        },
+        {
+          "label": "HN 社区讨论",
+          "url": "https://news.ycombinator.com/item?id=51136885"
+        }
+      ]
+    }
+  ]
+}
